@@ -1,0 +1,6 @@
+{
+  "name": "TPP Academy — Khóa Học & Lịch Khai Giảng",
+  "description": "Trang giới thiệu chương trình đào tạo TOEIC, VSTEP, Giao tiếp và lịch khai giảng theo tháng của trung tâm tiếng Anh TPP Academy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
